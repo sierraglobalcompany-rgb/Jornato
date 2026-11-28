@@ -1,3 +1,11 @@
+# JORNATO — RECOVERY HANDOFF VIGENTE · P1 · 28-NOV-2026
+
+Leer primero [continuidad canónica](JORNATO_CONTINUIDAD.md), [auditoría integral producto](JORNATO_AUDITORIA_INTEGRAL_PRODUCTO_10_PASADAS_Y_PLAN_RECUPERACION_20261128.md), [única orden Codex](CODEX_LOTE_ACTUAL.md). No repetir las diez pasadas ni volver a preparar R4. El dueño pidió continuar con entregas visibles. TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; si ya hay proceso R4/P1 activo, no duplicar ni intervenir. Última evidencia nueva R3, R4 resultado desconocido. R4-V2 archivada en commit cc0b6f8c882549085b21ba183c908d27b535227d; P1 la reutiliza solo si nunca comenzó.
+
+Objetivo P1: recuperar fuente privada, compilar entrada normal cuando sea posible, completar recorrido Local Gratis con UX real, mostrar capturas y APK QA privada, preservar WIP. Si build bloqueado, implementar UX independiente y distinguir widgets renderizados de APK. No tocar Mi A3, Docker, otros proyectos, producción ni ramas de producto. QA_DELTA y FLOW_ACCEPTANCE, un ZIP P1; ningún secreto/código/APK en GitHub o ZIP. OFF_DEVICE_BACKUP=NO hasta evidencia. HUMAN_UAT=PENDING_OWNER; RELEASE=NO_GO. Server H6, RRHH/ATS, métodos avanzados, Pro y monetización siguen en alcance integral; no reabrir N5-N7, no nueva auditoría general ni reescritura. Director recibe ZIP y decide siguiente salida.
+
+## Histórico conservado — no es orden vigente
+
 # JORNATO — RECOVERY HANDOFF ACTUAL · A2-R4-V2 · 22-NOV-2026
 
 **Regla más importante:** [Orden Codex vigente](CODEX_LOTE_ACTUAL.md) es `A2-R4-V2` **condicional**; **si A2-R4 original ya está en ejecución o entregó ZIP, NO iniciar V2**. Resolver ese ZIP con Director. No crear A3, no repetir N2–N7/A1/A2-R1–R3. [Auditoría única delta R4](JORNATO_A2_R4_V2_AUDITORIA_10_VERDUGO_10_JUEZ_20261122.md), [Continuidad canónica](JORNATO_CONTINUIDAD.md).
