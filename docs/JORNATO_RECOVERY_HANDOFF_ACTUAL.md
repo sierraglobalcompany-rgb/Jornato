@@ -1,25 +1,7 @@
-# JORNATO — RECOVERY HANDOFF VIGENTE · P1 · 28-NOV-2026
+# JORNATO — RECOVERY HANDOFF · P1-V2 · 28-NOV-2026
 
-Leer primero [continuidad canónica](JORNATO_CONTINUIDAD.md), [auditoría integral producto](JORNATO_AUDITORIA_INTEGRAL_PRODUCTO_10_PASADAS_Y_PLAN_RECUPERACION_20261128.md), [única orden Codex](CODEX_LOTE_ACTUAL.md). No repetir las diez pasadas ni volver a preparar R4. El dueño pidió continuar con entregas visibles. TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; si ya hay proceso R4/P1 activo, no duplicar ni intervenir. Última evidencia nueva R3, R4 resultado desconocido. R4-V2 archivada en commit cc0b6f8c882549085b21ba183c908d27b535227d; P1 la reutiliza solo si nunca comenzó.
+Leer [orden vigente](CODEX_LOTE_ACTUAL.md), [continuidad canónica](JORNATO_CONTINUIDAD.md), [auditoría integral](JORNATO_AUDITORIA_INTEGRAL_PRODUCTO_10_PASADAS_Y_PLAN_RECUPERACION_20261128.md), [auditoría delta P1 10V+10J](JORNATO_P1_V2_AUDITORIA_DELTA_10V_10J_20261128.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-V2-20261128. No crear P2/A3 ni repetir revisión del mismo prompt. V2 solo si P1 no empezó; si está activo/terminado/incompleto, conservar y recuperar evidencia.
 
-Objetivo P1: recuperar fuente privada, compilar entrada normal cuando sea posible, completar recorrido Local Gratis con UX real, mostrar capturas y APK QA privada, preservar WIP. Si build bloqueado, implementar UX independiente y distinguir widgets renderizados de APK. No tocar Mi A3, Docker, otros proyectos, producción ni ramas de producto. QA_DELTA y FLOW_ACCEPTANCE, un ZIP P1; ningún secreto/código/APK en GitHub o ZIP. OFF_DEVICE_BACKUP=NO hasta evidencia. HUMAN_UAT=PENDING_OWNER; RELEASE=NO_GO. Server H6, RRHH/ATS, métodos avanzados, Pro y monetización siguen en alcance integral; no reabrir N5-N7, no nueva auditoría general ni reescritura. Director recibe ZIP y decide siguiente salida.
+Último resultado R3 (SHA256 5C3E7B1758380CE8D7895C1EF1981F2FD131A4A90F79C8A300BAF57153214D11); 22 variantes recuperadas, cast AGP9/Flutter, sin APK. R4-V2 orden exacta archivada en commit cc0b6f8c882549085b21ba183c908d27b535227d, no resultado recibido. R4 activo no interferir; cerrado leer ZIP; nunca iniciado ejecutar una vez si prerrequisitos válidos; incompleto o bloqueado no repetir ni limpiar y continuar UX independiente sobre fuente/caché seguras. No reejecutar build dependiente de causa no resuelta.
 
-## Histórico conservado — no es orden vigente
-
-# JORNATO — RECOVERY HANDOFF ACTUAL · A2-R4-V2 · 22-NOV-2026
-
-**Regla más importante:** [Orden Codex vigente](CODEX_LOTE_ACTUAL.md) es `A2-R4-V2` **condicional**; **si A2-R4 original ya está en ejecución o entregó ZIP, NO iniciar V2**. Resolver ese ZIP con Director. No crear A3, no repetir N2–N7/A1/A2-R1–R3. [Auditoría única delta R4](JORNATO_A2_R4_V2_AUDITORIA_10_VERDUGO_10_JUEZ_20261122.md), [Continuidad canónica](JORNATO_CONTINUIDAD.md).
-
-## Fuente de verdad y decisiones
-
-Último ZIP R3 verificado directamente: SHA `5C3E7B1758380CE8D7895C1EF1981F2FD131A4A90F79C8A300BAF57153214D11` 9.188B/7 miembros/CRC PASS/manifiesto 6/6. 82/82 fuentes reutilizadas, caché A2 con 22 variantes A1 recuperadas (39 JAR nuevos) y una ejecución Gradle `:app:assembleB14qaDebug` exit1 `ClassCastException ApplicationExtensionImpl→AbstractAppExtension` al aplicar plugin Flutter 3.47.8 con AGP9.1.0. **No APK**. La solución oficial mínima `android.newDsl=false` se prueba solo en copia privada `private/r4/candidate/android/gradle.properties`, sin alterar otras flags/versions, WIP ni SDK. Editor preserva bytes, finales de línea y BOM; 10 fixtures sintéticos PASS. A2-R4-V2 guarda una sola ejecución Gradle y ZIP `delivery-r4`; si otro fallo, STOP con causa (sin nuevas flags en cascada).
-
-## Restricciones
-
-`D:\codex\Jornato` WIP rama `codex/jor-b08-h4-domain-20261025` HEAD `faf5fe283191f8b5a2724b397009512a2caec1b6`, 235 entradas, staged0, índice `25CC609803D7E68D5F3ECF428198B2432CF1EA37030546735DD3F03299D905E1` intacto según R3. Solo lectura; no Git add/commit/push/merge/rebase. Otros Codex en el mismo host. Docker Desktop diagnóstico sin autorización, PHP/BD solo aislados, NO usar. Fuentes avanzadas solamente en candidato privado, no en GitHub. Flutter N5 y Pub A1 PASS scoped, no repetir. R1/R3 ZIPs no tocar. Sin Android físico, sin teléfono, SQLCipher/Keystore/corrupción/reinicio/backup externo no probados. `RELEASE=NO_GO`. `QA_DEBUG_CLEARTEXT=true` era fuente debug, no verificar release desde ese dato.
-
-## Qué hace quien sigue
-
-- Si **NO comenzó** A2-R4: **Codex Luna** ejecuta el único archivo `docs/CODEX_LOTE_ACTUAL.md` (también Markdown descargable), no auditoría adicional. Un delta de propiedad y un build, ZIP único sanitizado.
-- Si A2-R4 original **comenzó o finalizó**: **ChatGPT Director** revisa su ZIP, no se lanza V2. Si hay APK, static QA primero, luego autorización para Android físico; si hay bloqueo, causa concreta antes de otra acción.
-- GitHub: documentos en PR2 DRAFT, **nunca publicar** APK, fuentes privadas, claves, logs crudos, datos laborales. main/PR1/PR3 sin cambios.
+P1 entrega privada reproducible y flujo real F01–F08; un tema, navegación, servicios actuales, APK normal no integration_test, capturas reales trazadas; F01–F07 runtime y seis estados APK para PASS_VISIBLE_SCOPED. Host widgets no runtime, HUMAN_UAT=PENDING_OWNER, ANDROID_PHYSICAL=NOT_RUN. Un ZIP P1 sanitizado, APK/snapshot privados. Sin WIP mutations, Docker, teléfono, código público, servicios pagos o merge/deploy. OFF_DEVICE_BACKUP=NO. No declarar Local Gratis comercial cerrado ni reducir release integral. H6 servidor, Pro, RRHH, remuneración y selección permanecen pendientes. RELEASE=NO_GO. NEXT=CODEX_LUNA si P1 no comenzó; Director adjudica resultado existente o nuevo. Histórico P1-V1: commit 822528863cdbea3c01d0572d50eb2e3780433ba8.
