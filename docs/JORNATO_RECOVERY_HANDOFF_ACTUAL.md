@@ -1,3 +1,8 @@
+# JORNATO — RECOVERY HANDOFF · P1-R2-V2 · 29-NOV-2026
+
+Leer [orden única](CODEX_LOTE_ACTUAL.md), [continuidad](JORNATO_CONTINUIDAD.md) y [auditoría delta](JORNATO_P1_R2_V2_AUDITORIA_DELTA_10V_10J_20261129.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R2-V2-20261129. V2 solo si R2 nunca empezó; en caso contrario no interferir, recuperar ZIP R2. R2 previo en commit 7df14891a94626d55d33b51572fed1cce5eae60b. Propietario abre ROOT P1 con escritura limitada. Codex prueba G0, conserva mismo candidato, no nueva copia. A/B/C intactas; no repetir auditorías previas. Tooling separado, rutas reales y caches privadas; si bloqueo host, Android puede proceder si preflight propio y sin defecto crítico conocido. R4 no llegó Gradle según ZIP R1, causa firma; una firma debug privada nueva si necesaria, variante efectiva y huella verificada, un build normal para probar android.newDsl=false. No R4 repetido ni nueva versión. No APK hasta resultado real. No teléfono, Docker, WIP mutations, push/merge/deploy, servicios pagos ni GH Actions. Snapshot delta y ZIP único. RELEASE=NO_GO. NEXT=CODEX_LUNA si R2 no inició; Director recibe resultado.
+
+## Histórico anterior (no ejecutar)
 # JORNATO — RECOVERY HANDOFF · P1-R2 · 29-NOV-2026
 
 Leer [orden única](CODEX_LOTE_ACTUAL.md) y [continuidad](JORNATO_CONTINUIDAD.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R2-20261129. Propietario debe seleccionar ROOT P1 como workspace local con escritura limitada antes de ejecutar; verificar permiso efectivo; no abrir todo D:\codex ni modificar sandbox global. Si no permite escribir, STOP sin nueva auditoría. R1 cerrado; no repetir R1/R4/P1 desde cero. Archivo histórico R1: commit b53e9574dfc3db8b8bab2e3d3f3526e7cb19983d.
