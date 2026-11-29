@@ -1,3 +1,14 @@
+# JORNATO — CONTINUIDAD CANÓNICA · P1-R2-V2 · 29-NOV-2026
+
+Orden única condicional: [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md), TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128, PROMPT_REVISION=P1-R2-V2-20261129. **V2 solo si R2 original nunca comenzó.** Si R2 activo, terminado o checkpoint/entrega existente, preservar y adjudicar; no iniciar V2 ni duplicar build. R2 original archivado en commit 7df14891a94626d55d33b51572fed1cce5eae60b. No reabrir P1-R1/R4. [Auditoría delta 10V+10J](JORNATO_P1_R2_V2_AUDITORIA_DELTA_10V_10J_20261129.md) cerrada documentalmente; no repetir sin nueva evidencia.
+
+## Delta operativo aprobado documentalmente
+- El propietario selecciona ROOT P1 como proyecto local, escritura limitada. Gate efectivo de candidato y entrega propios; temporales y herramientas se evalúan por separado. Nunca pedir acceso global ni escritura WIP; GIT_OPTIONAL_LOCKS=0 para lectura del índice. Reutilizar snapshot R1 desde referencia real del ZIP; no declarar restore reutilizado si no accesible.
+- A/B/C conservadas literalmente, F01–08 y alcance integral sin recorte. Mapear caches/outputs efectivos, metadata Pub y SDK included build; recursos privados autorizados o bloqueo de herramienta afectada, no detener código independiente. No descargar ni copiar SDK por rutina.
+- R4 sin Gradle por clave efímera ausente según R1; no hay ZIP R4 directo. Probar android.newDsl=false una sola vez en build final P1, no R4 duplicado. Si firma antigua no usable, nueva keytool debug privada autorizada al entregar prompt; alias y huella esperada, asignación real a variante QA y verificación apksigner. No tocar antigua ni release. Target normal verificado, inventario output previo, sin signingReport/tasks/build exploratorio. Host y Android independientes salvo defecto crítico de fuente conocido. No instalar sobre teléfono/AVD ajeno ni reemplazar datos.
+- Un ZIP R2 sanitizado, snapshot delta, F01–08 y QA real, APK privada si válida. PASS_VISIBLE_SCOPED solo F01–07 runtime y seis capturas reales legibles más snapshot y APK; UAT pendiente, release NO_GO. No publicar PIN ni rutas personales. Director no ejecutó Windows ni validó scripts locales. No nueva auditoría por rutina.
+
+## Estado previo conservado (no orden vigente)
 # JORNATO — CONTINUIDAD CANÓNICA · P1-R2 · 29-NOV-2026
 
 Orden única vigente: [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R2-20261129. R1 cerrado parcial. **Antes de ejecutar, propietario selecciona el ROOT P1 como proyecto local con escritura limitada, no WIP ni acceso global.** Codex verifica permiso real; si no, BLOCKED_WORKSPACE_WRITE. No repetir R1/R4 ni iniciar P2/A3. No duplicar ejecución activa.
