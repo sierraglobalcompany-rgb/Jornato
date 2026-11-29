@@ -1,3 +1,16 @@
+# JORNATO — CONTINUIDAD CANÓNICA · P1-R1 REANUDACIÓN · 29-NOV-2026
+
+Orden vigente: [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R1-20261129. P1-V2 fue ejecutado parcialmente; no ejecutar V1/V2 nuevamente, ni P2/A3. Reanudar el mismo candidato privado, si no hay ejecución activa. P1-V2 exacto archivado en commit 89714a3ce431dc23a845a3b6a79b3ed5396c35a0.
+
+## Nueva evidencia y adjudicación
+- Reporte Codex 29-nov: PARTIAL_WITH_GAPS; N5 232 fuentes reportadas; candidato de trabajo en ROOT/private/candidate, sin snapshot final, restore NOT_RUN. WIP PRE=POST reportado (235, staged0). Pub offline locked pasó; analyze/4 tests home anteriores a Lato no validan final. DLL sqlite3.dll host bloqueada y cuota impidió nueva ejecución. ZIP no creado por permiso de escritura; no hay manifiesto.
+- Director inspeccionó 5 archivos Dart y 6 PNG 390x844. 04/06 idénticos SHA256 976ec754c2b94f7f321df94f6e65812bfe02207736ddd461db028074b1cfb49e, 5 estados distintos, iconos y CTA mal renderizados, cinta DEBUG. Ahem/MaterialIcons es hipótesis de harness, no defecto Android demostrado. visual-progress solo test-start. F01/F04/F08 parcial, F02/F03/F05/F06 sin validar, F07 NOT_RUN.
+- main normal abre JornatoHomeScreen, Lato; home push KioskScreen; PopScope no permite retorno y popUntil(isFirst) puede desmontar kiosco en limpieza. Harness DB inyectado deja _store null y _refreshAdminData exige store: brecha de QA admin. PersonalScreen depende de API, no modo personal offline. Kiosco tiene servicios/funciones existentes, no reescribir. P1-R1 corrige navegación, fixture, UX y captura final con evidencia de recorridos, no otra auditoría.
+- R4 CLOSED_BLOCKED_ENV reportado, causa y evidencia no recibidas. Recuperar log/ZIP existente, no repetir R4 ni atribuir error R3 a R4. Build normal solo si causa resuelta acreditada; host independiente. DLL y escritura: solo recursos propios/raíces autorizadas, no eludir cuota/sandbox; fallback de ZIP en ruta propia autorizada. Sin ZIP, declarar bloqueo, no inventarlo.
+- Cerrar snapshot y restore muestral, F01–08, QA delta, capturas legibles trazadas; APK normal si posible. Android real NOT_RUN, HUMAN_UAT=PENDING_OWNER, OFF_DEVICE_BACKUP=NO, RELEASE=NO_GO. Sin Docker, teléfono, WIP mutations, GH Actions, push/merge/deploy, servicios pagos o datos reales. Director adjudica ZIP. Alcance integral sin recorte.
+
+## Histórico anterior conservado (no es orden vigente)
+
 # JORNATO — CONTINUIDAD CANÓNICA · P1-V2 · 28-NOV-2026
 
 **Orden única condicional:** [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md), TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128, PROMPT_REVISION=P1-V2-20261128. V2 sustituye V1 exclusivamente si P1 nunca empezó. Si P1 activo, terminado o checkpoint incompleto, preservar ejecución y evidencia, no duplicar. [Auditoría integral del producto](JORNATO_AUDITORIA_INTEGRAL_PRODUCTO_10_PASADAS_Y_PLAN_RECUPERACION_20261128.md) y [auditoría delta P1 10V+10J](JORNATO_P1_V2_AUDITORIA_DELTA_10V_10J_20261128.md) cerradas documentalmente. No repetir sin delta material.
