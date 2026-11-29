@@ -1,3 +1,10 @@
+# JORNATO — RECOVERY HANDOFF · P1-R3-V2 · 29-NOV-2026
+
+Leer [orden única](CODEX_LOTE_ACTUAL.md), [continuidad](JORNATO_CONTINUIDAD.md) y [auditoría delta 10V+10J](JORNATO_P1_R3_V2_AUDITORIA_DELTA_10V_10J_20261129.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R3-V2-20261129. V2 solo si R3 no inició cambios/QA/build; si ya inició, recuperar su evidencia sin duplicar. R3 original archivado en commit 03d76cfc86af640a2586fb9a9941a09a4174ef80. R2 quedó bloqueado antes de editar.
+
+DEV=D:\codex\Jornato única fuente activa con permisos normales. G0 rutas y exclusividad, G1 inventario unión 232 base y altas, G2 backup exacto verificado, G3 Git local seguro sin upstream o backup+delta si Git bloqueado, G4 reconciliación B/D/P de 7 deltas y brechas, G5 coherencia. No sobrescribir divergencias ni inferir bajas, no crear nueva candidata, no publicar. P1/N5/R1 históricos preservados. A/B/C y Android idénticas; F01–08, QA focal y una compilación normal final si posible, firma privada y AGP pendiente. Un ZIP R3, APK privada si válida. No Docker, teléfono ni otros proyectos; H6 siguiente corte aislado. RELEASE=NO_GO; OFF_DEVICE_BACKUP=NO; HUMAN_UAT=PENDING_OWNER. Director no ejecutó Windows; siguiente Codex si no inició R3, luego Director. No otra auditoría del mismo delta.
+
+## Histórico anterior (no ejecutar)
 # JORNATO — RECOVERY HANDOFF · P1-R3 · 29-NOV-2026
 
 Leer [orden única](CODEX_LOTE_ACTUAL.md), [continuidad](JORNATO_CONTINUIDAD.md) y auditoría integral histórica. TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R3-20261129. R2-V2 reportó BLOCKED_WORKSPACE_WRITE, sin cambios ni checkpoint/entrega R2. Propietario decidió continuar con simplificación. Ahora DEV=D:\codex\Jornato es única fuente activa, previa custodia y consolidación; abrir solo DEV como workspace con escritura limitada. No mantener WIP intocable indefinidamente ni abrir nueva candidata. No acceso global. P1 y laboratorios históricos inmutables. R2-V2 exacto y auditoría archivados en commit aaf88d31d476aeacbcd868e28e8c369d3d7b4aff.
