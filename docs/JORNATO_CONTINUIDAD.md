@@ -1,3 +1,16 @@
+# JORNATO — CONTINUIDAD CANÓNICA · P1-R3-V2 · 29-NOV-2026
+
+**Orden única condicional:** [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md), TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R3-V2-20261129. V2 solo si R3 original no comenzó cambios de fuente/índice/refs ni QA/build. Si R3 activo o con checkpoint/entrega, conservar y adjudicar R3; no duplicar. Bloqueo G0 sin escrituras admite V2 con permiso normal. R3 original archivado en commit 03d76cfc86af640a2586fb9a9941a09a4174ef80. [Auditoría delta 10V+10J](JORNATO_P1_R3_V2_AUDITORIA_DELTA_10V_10J_20261129.md) cerrada documentalmente, no repetir. Director verificó 7/7 pares de hashes N5/R1 y 232 rutas base, no el DEV vivo.
+
+## Cambio operativo
+- DEV=D:\codex\Jornato, una fuente activa; seleccionar solo DEV como workspace normal. P1 y laboratorios históricos solo lectura. G0 comprueba rutas reales y exclusividad, enlaces y colisiones Windows, git-dir/common-dir; no ACL, acceso global ni otros proyectos.
+- Inventario unión de 232 base y altas legítimas. Backup original privado exacto de fuentes, incluidas no trackeadas; exclusiones sensibles sin exposición. LOCAL privado ignorado y comprobado; archivo cerrado, no otra fuente ejecutable. No limitarse a siete deltas ni restaurar bajas/renombres por conjetura.
+- Reconciliación B/D/P por ruta, ABSENT distinto de vacío; merge divergente solo con B bytes verificados y contexto; revalidar D antes de escribir y registrar fases para reanudar. Si conflicto, conservar D y bloquear solo dependientes; no declarar fuente completa con brechas críticas.
+- Git checkpoints únicamente si metadata, hooks/filtros/firma y permisos seguros; rama sin upstream, paths explícitos, backup exacto y delta si Git bloqueado, sin bypass. No push. A/B/C y sección Android idénticas a R3, F01–08 sin recorte. QA sobre fuente de producto, no archivos LOCAL. Una compilación normal final si requisitos permiten, firma QA privada, AGP9 pendiente, no R4 repetido. Un ZIP R3 sanitizado. OFF_DEVICE_BACKUP=NO, RELEASE=NO_GO, HUMAN_UAT=PENDING_OWNER. Docker, teléfono, otros proyectos y publicación prohibidos. H6 servidor aislado siguiente corte; alcance integral conservado.
+- NEXT=CODEX_LUNA si R3 no inició; si inició, Director recibe su evidencia. No repetir revisiones históricas.
+
+## Estado anterior preservado (no orden vigente)
+
 # JORNATO — CONTINUIDAD CANÓNICA · P1-R3 FUENTE ÚNICA · 29-NOV-2026
 
 **Orden única vigente:** [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md). TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R3-20261129. R2-V2 reportó BLOCKED_WORKSPACE_WRITE antes de editar, sin checkpoint ni entrega R2. Propietario pidió continuar tras propuesta de simplificar. R3 sustituye la restricción de mantener WIP intocable exclusivamente para consolidación segura y desarrollo local de Jornato. Al entregar la orden autoriza checkpoints Git locales, no publicación ni acceso global. Si ejecución posterior activa o estado incierto, no duplicar.
