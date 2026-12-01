@@ -1,3 +1,12 @@
+# JORNATO — R7 AUTORIZADO · 01-DIC-2026
+
+STATE=AUTHORIZED_B_READY; OWNER_NEXT=CODEX_LUNA; RELEASE=NO_GO.
+Autorización expresa del propietario (01-dic-2026 23:54 UTC): «Autorizo expresamente la alternativa B de R7: probar el APK R6 exacto con su certificado debug en un AVD nuevo, vacío y desechable exclusivo de Jornato. Sin teléfono, sustitución de instalaciones ni publicación.»
+Única orden vigente: [P1-R7-20261201 ruta B](https://github.com/sierraglobalcompany-rgb/Jornato/blob/4cd38b8cc4aecff995c3bd992e03368e95a62b4d/docs/CODEX_LOTE_ACTUAL.md), blob c07b572ceda91fdb85ed7e1d71909d79235fc628, SHA256 762a68495c0d5ba1fc3ba7dec3081ee1ab888d486b147f61de55db0263cd744b. Ruta A no autorizada, no buscar keystore, no firmar ni recompilar. Reutilizar APK exacto R6 SHA256 D1D252499D5713D3123758B51E22DD535980065632AC55D2ADCF06B42CE46DBF y certificado debug 5435a892a30b3e5387e9ef6272f3b1c073ff1a9fe19741f1d5060200f680b78e. SIGNATURE_R3=BLOCKED_MISMATCH; QA_SCOPE=FRESH_AVD_R6_DEBUG_ONLY. Verificar identidad, instalar una vez sin reemplazo solo en AVD nuevo vacío exclusivo autorizado, F01–07 reales, diálogo admin pendiente, seis capturas reales y ZIP único. No repetir Pub/analyze/tests/build, no editar fuentes; si defecto, registrar y avanzar flujos independientes. PASS_FRESH_AVD_SCOPED no sustituye firma R3 ni habilita release. R7_EXECUTION=NOT_VERIFIED; no duplicar si activo/cerrado. Después ZIP sigue Director. Permisos normales de plataforma vigentes, sin teléfono, Docker, otros proyectos, publicación ni cambios globales. El HOLD anterior queda superado SOLO por esta autorización B; histórico R6 y R7 condicionado abajo, no ejecutar como otra orden.
+
+
+---
+
 # JORNATO — ESTADO POST R6 · 01-DIC-2026
 
 R6 cerrado PARTIAL_WITH_GAPS; ZIP 11106 bytes SHA256 9A30CEAB7568A5491C2EAE591ADEF6A38463CDECB374626A842A3A2C7438C05F, 7 miembros CRC PASS, 6/6 tamaños SHA256 CRC32 y cobertura exacta verificados directamente. R6 reporta 240/240 hashes pre/post iguales, lock F515D69563850E8893A17585D8BAB57A8E6484E18CE1FEF4BDDC6BB836F83B34 inalterado. Red oficial PASS tras permiso focal normal; Flutter 3.47.8/Dart 3.13.7, Pub locked exit0 (86 locked, 87 raíces y 20 plugins existentes), analyze PASS, repo auth y widget aislado PASS_SYNTHETIC_HOST, 10 tests focales PASS, Gradle 9.3.1-all/JDK17 build normal exit0. Namespace correcto sin parche. Test admin amplio llegó a Hoy pero falló al cerrar diálogo; no resuelto, test exploratorio restaurado. F01–07 PARTIAL_HOST_ONLY, 0/7 runtime aceptados, F08 GAP. No fuente modificada reportada, no AVD/PNG/físico.
