@@ -1,3 +1,14 @@
+# JORNATO — ESTADO ACTUAL POST R4 · 30-NOV-2026
+
+**Única orden vigente R5:** [CODEX_LOTE_ACTUAL.md](https://github.com/sierraglobalcompany-rgb/Jornato/blob/ae3d7fd4bf0e2dcf15af047d379e7f4b6f265ca1/docs/CODEX_LOTE_ACTUAL.md), blob 6f0e92b85e8531484ef01ed8e543ce1a9329f0dd, TASK JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128, PROMPT_REVISION=P1-R5-20261130. R4 cerrado PARTIAL_WITH_GAPS; ZIP 8221 bytes, SHA256 EF9FCE704CA0F869F2008492B5E5C4BBA500830C95D9173C0C282BB805EC2EE5, 7 miembros CRC PASS, 6/6 manifest íntegro y cobertura exacta verificada por Director. R4 reporta no código modificado, 235 rutas status, siete SHA fuente/lock/backups R3 coincidentes. Pub, QA y build NOT_RUN, APK/PNG 0. Flutter 3.47.8 no localizado y JDK esperado ausente; Transaction correcto según inspección estática, PBKDF2 dentro transacción no prueba causa. Discrepancia textual SHA metadata en QA vs IDENTITY, no usar metadata histórica. No repetir preflight R4 ni G1–G5, pruebas históricas o búsqueda general.
+
+**Decisión causal nueva:** restaurar Flutter 3.47.8 stable Windows x64/Dart 3.13.7 exacto desde archivo oficial si no hay copia verificada; SHA256 11e19ea3409808fe3b3765ea8149640c299e58cce6eda7c9f38fc1b4a193eb6e, framework 737ba8f885dc774b53b442759999a312c9461e4e, índice https://storage.googleapis.com/flutter_infra_release/releases/releases_windows.json. Descarga privada solo al entregar orden el propietario, sin instalación global. JDK 17.0.19.10 reportado visible puede usarse si identidad/procedencia válidas; AGP 9.1 exige JDK 17, no parche exacto. JDK no bloquea Pub/host. Una resolución Pub locked, diagnóstico causal auth, F01–08, namespace condicionado, QA focal, congelar fuente y único build normal, APK/runtime/capturas autorizados, ZIP único. R5 no ejecutada/verificada aún. No Docker/telefono, no otros proyectos ni acciones CI. No release. F08, H6, Pro, RRHH/ATS y lanzamiento integral permanecen. OFF_DEVICE_BACKUP=NO; UAT pendiente. NEXT=CODEX_LUNA si R5 no iniciada; después ZIP Director. Si activa no duplicar ni reiniciar; si cerrada adjudicar. Historial exacto R4 en 4ce97c1cd9ec37785f51526a714122323aef8ba7; R3 en a8c859630ef6b6a065abd4a4153d448ca6e54322. El texto histórico de abajo no es una orden.
+
+
+---
+
+## Histórico R4 (cerrado, no ejecutar)
+
 # JORNATO — CONTINUIDAD CANÓNICA · P1-R4 · 30-NOV-2026
 
 Orden única: [CODEX_LOTE_ACTUAL.md](CODEX_LOTE_ACTUAL.md), TASK=JOR-P1-PRODUCTO-VISIBLE-LOCAL-20261128; PROMPT_REVISION=P1-R4-20261130. R3-V2 cerrado PARTIAL_WITH_GAPS. DEV única fuente activa reportada, NO repetir consolidación ni abrir nueva candidata. Histórico R3 y auditoría: commit a8c859630ef6b6a065abd4a4153d448ca6e54322.
