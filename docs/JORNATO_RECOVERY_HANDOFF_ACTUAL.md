@@ -1,3 +1,17 @@
+# JORNATO — CHECKPOINT POST H6-R7 / ORDEN H6-R8 · 06-DIC-2026 Colombia
+
+STATE=READY_QA_EXISTING_CONTRACT_ONLY
+LAST_CLOSED=H6-R7-V2 / R7_PARTIAL_PRODUCT_DELTA
+R8_ISSUED_NOT_EXECUTED_BY_DIRECTOR
+OWNER_NEXT=CODEX_LUNA; NEXT_OWNER_AFTER_RETURN=CHATGPT_DIRECTOR
+AUTH_B14=APPROVED_EXPLICIT; AUTH_A_B_C=APPROVED_EXPLICIT; AUTH_D_E=APPROVED_EXPLICIT
+AUTH_MULTI_SITE_EXPANSION=NOT_APPROVED; RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+WORKTREE_LOCAL=NOT_VERIFIED; CURRENT_DOCKER_STATE=NOT_VERIFIED; RESTART_CODEX=NO
+
+[Orden vigente condensada + adjudicación R7](https://github.com/sierraglobalcompany-rgb/Jornato/blob/441f4959c81052b8501c1860a72caa3d0fa09cf6/docs/CODEX_LOTE_ACTUAL.md) blob 2b62dcf291140f00eaa4a86dc335ba402ce14ef5. Archivo exacto local entregado al usuario CODEX_JORNATO_H6_R8_CIERRE_CONCURRENCIA_Y_SEDES_20261206.md, 25972 bytes SHA256 625a41669c02057aced7c067f57f2c091e5fa6c492f9d59e6e57aafad601e9c5; remoto condensado, no copia idéntica. ZIP R7 11728 bytes SHA256 bfddd46db93bfb5806e7d43ff4676b241ac6c3e618ea2123d83341c3810959ff CRC32 99dbe114, 10 miembros, testzip, manifiesto 9/9, inventarios delta/candidato 10/10 comprobados directamente; QA reportada 8/240, G0/G2/G3 PASS_FOCAL, G1/G5 PARTIAL, G4 HOLD_TOOLCHAIN, visual NOT_RUN. V10 omisión HTTP/DB C 60000ms; duplicado fixture, rollback pos-escritura, original intacto; adyacencia 14400000ms; V13-02 GAP_CONTRACT, V13-03/04 NOT_RUN_CONCURRENCY. Preimagen saneada 308/308 restore reportado es PRE-R7, no respaldo post-R7 ni fuera de equipo. Base 8080 y stack preservados reportados, 8081 cerrado. No repetir R7 ni autorizaciones A–E. R8: custodia post-R7 y runtime focal, comprobar frontera sede sin quitar unicidad ni ampliar permisos, dos procesos/conexiones reales y observación de frontera de lock C/E y sync, lectura consistente, reparar causa demostrada, regresiones sólo afectadas/no acreditadas, navegador/Flutter sólo capacidad causal autorizada. Propuesta multi-sede identidad única + asignaciones explícitas pendiente de aprobación; no inferir autoridad. Una entrega ZIP o HOLD concreto, después Director; no R9 automático. Si R8 en curso/cerrado, no duplicar. H6 integral, RRHH/ATS, Android, restore, seguridad, UAT y release pendientes. Sin código privado publicado ni CI/merge/deploy. Encabezado prevalece sobre estado R7/R6 histórico. [Checkpoint anterior](https://github.com/sierraglobalcompany-rgb/Jornato/blob/be90ee798e1c6fc243399df7c798b8e06aba9b8f/docs/JORNATO_CONTINUIDAD.md).
+
+---
+
 # JORNATO — CHECKPOINT ACTUAL H6-R7 V2 · 05-DIC-2026 Colombia
 
 STATE=READY_FOR_LOCAL_EXECUTION_WITH_GUARDS
