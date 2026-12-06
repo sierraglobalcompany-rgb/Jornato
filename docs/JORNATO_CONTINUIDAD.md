@@ -1,3 +1,22 @@
+# JORNATO — CHECKPOINT H7-B17 V2 AUTORIZADO · 06-DIC-2026 Colombia
+
+STATE=READY_B17_APPROVED_QA
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_V2_ISSUED_NOT_EXECUTED_BY_DIRECTOR
+OWNER_NEXT=CODEX_LUNA; NEXT_OWNER_AFTER_RETURN=CHATGPT_DIRECTOR
+AUTH_B14_A_B_C_D_E=APPROVED_EXPLICIT; AUTH_MULTI_SITE_EXPANSION=NOT_APPROVED
+NO_R9_ORDER; RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED; H6_GLOBAL=NO_GO
+WORKTREE_LOCAL=NOT_VERIFIED; CURRENT_DOCKER_STATE=NOT_VERIFIED; RESTART_CODEX=NO
+
+Propietario, 06-dic-2026 21:22:17 UTC (16:22:17 Colombia), literal: «si es el camino adecuado si acepto el contrato». Director contrasta B17 original, R8 FINAL_REPORT y checkpoint remoto; dictamen afirmativo tras 10V+10J diferenciales de la orden B17. Condición satisfecha y aceptación registrada para §1.1–1.4 original, sólo implementación/QA local aislada. §1 idéntico en V2 (SHA256 segmento incluyendo separación 58bb1b9023b38625c1e85fd27c56dd12ba4045f83b155a696271bc351d940d98). V1 23071 bytes SHA256 35f305226cc411ecc064c3fcc6188ffc9cb27b6ae4cb9008e353d55417a660f4, archivado documentalmente en 060ab2ad29bba3e28e85e8d1778a5daa7d26f648. No ampliar derechos, no pedir nuevamente aprobación B17/A–E. No confundir aceptación técnica con homologación legal, soporte clínico, multisede, otros módulos restringidos ni release.
+
+[ORDEN V2 EXACTA COMPLETA](https://github.com/sierraglobalcompany-rgb/Jornato/blob/a13d03e245589c6b58eac0c4af376ae52ec8b9e8/docs/CODEX_LOTE_ACTUAL.md), Git blob c72ee0131d2a30de60dfff86a54e8a679e5617f4 coincide con archivo descargable CODEX_JORNATO_H7_B17_V2_AUDITADO_AUTORIZADO_20261206.md, 43280 bytes, 155 líneas, SHA256 2b3dc3f39bb6b1cf565c57a814edd1ff04cf003eae49b14aa1e1954dbdc971ff. Esta vez el remoto sí conserva copia exacta, no sólo checkpoint condensado. V2 reemplaza V1 no iniciada; si B17 activo/cerrado, no interrumpir/duplicar, adjudicar retorno existente. Orden no ejecutada por Director. 10V+10J §1B sobre B17: aplicación vs aprobación, reserva invalidada, capacidades independientes, texto sensible, consentimiento real, solape trabajo/justificación tardío, días civiles exactos, transición y reversión única, saldo coherente, pruebas temporales legítimas. §1A precisa ejecución sin cambiar §1; no volver a auditar sin delta material. B17 servidor/Blade/API, ledger único, transacciones, grants existentes por generación, datos mínimos, no autoaprobación, no otro motor ni cálculo legal. Casos propios ambiguos fail-closed, no cancelar/resolver automáticamente sin regla, conservar alcance comercial. QA T01–05 con oráculos, reutilizar harness R8 y guardar traza numérica durable antes de teardown; no repetir R8 sin dependencia. ZIP único JOR-H7-B17-V2-20261206-UNICO.zip o HOLD concreto. Siguiente tras resultado Director.
+
+R8 focal aceptado con límite NOT_RETAINED de IDs/timing/hash en V13-03A/B/03R/04; E06 62809/62810, 30/1197 reportadas. V13-02 GAP_CONTRACT; visual NOT_RUN, Flutter HOLD_TOOLCHAIN, Android HOLD_PLATFORM; restore/seguridad/UAT/backup externo/release pendientes. No código privado publicado, CI/merge/deploy ni otro proyecto. Custodia local post-R8 y Docker aislado antes de edición. R8 archivado y sin R9. H6 Pro integral, B18 homologado, B19/B20, integración nativa y H9/H10 conservados en orden §6; no recortar alcance. Este encabezado prevalece sobre cualquier HOLD_OWNER_APPROVAL_B17 histórico. [Checkpoint anterior](https://github.com/sierraglobalcompany-rgb/Jornato/blob/060ab2ad29bba3e28e85e8d1778a5daa7d26f648/docs/JORNATO_CONTINUIDAD.md).
+
+---
+
 # JORNATO — CHECKPOINT POST R8 / B17 CONDICIONAL · 06-DIC-2026 Colombia
 
 LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
