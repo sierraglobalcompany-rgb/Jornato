@@ -1,3 +1,17 @@
+# JORNATO — CHECKPOINT H6-R8 V2 AUDITADO · 06-DIC-2026 Colombia
+
+STATE=READY_QA_EXISTING_CONTRACT_ONLY
+LAST_CLOSED=H6-R7-V2 / R7_PARTIAL_PRODUCT_DELTA
+R8_V2_ISSUED_NOT_EXECUTED_BY_DIRECTOR
+OWNER_NEXT=CODEX_LUNA_IF_V1_NOT_STARTED; IF_V1_ACTIVE=DO_NOT_DUPLICATE; IF_V1_CLOSED=ADJUDICATE_EXISTING_RETURN
+AUTH_B14=APPROVED_EXPLICIT; AUTH_A_B_C=APPROVED_EXPLICIT; AUTH_D_E=APPROVED_EXPLICIT
+AUTH_MULTI_SITE_EXPANSION=NOT_APPROVED; RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+WORKTREE_LOCAL=NOT_VERIFIED; CURRENT_DOCKER_STATE=NOT_VERIFIED; RESTART_CODEX=NO
+
+Orden vigente condensada con 20 pasadas diferenciales: [CODEX_LOTE_ACTUAL](https://github.com/sierraglobalcompany-rgb/Jornato/blob/5a6047ba2140fb9f3f2b0c991164792c916e81c3/docs/CODEX_LOTE_ACTUAL.md) blob d73d48f030919ac318d82c01fe4ff3f88b5e92cf. Markdown exacto entregado al usuario CODEX_JORNATO_H6_R8_V2_INTEGRIDAD_PRO_AUDITADO_20261206.md 37601 bytes SHA256 803f7226bfe9a3007e4f9392bed4c6f74cdc0e23df7f8e7ccbe709348533285b; remoto condensado, no copia idéntica. V1 SHA256 625a41669c02057aced7c067f57f2c091e5fa6c492f9d59e6e57aafad601e9c5 archivada en c36dfbd64cfdbb0f96210630165d62bb9fc5f0b8, sustituida sólo si no inició. Si activa no interrumpir ni duplicar; si cerrada adjudicar retorno. R7 cerrado y 8/240 reportados, V10 focal, V13-02 GAP, V13-03/04 NOT_RUN; no repetir R7 ni A–E. V2 refuerza espera MariaDB real (pre-query/sleep no PASS), PDO escritor y observador test-only, esquema y fixtures confirmados, protocolo padre/workers y limpieza, positivos C/E y lectura multiquery cruzando commit, sync sólo legítimo, stale/replay R7 aplicable no acreditado, bind read-only y orden del padre, terminal sin R9 automático. Una vertical, una entrega JOR-H6-R8-V2-INTEGRIDAD-PRO-20261206-UNICO.zip o HOLD concreto. No ampliar multi-sede ni quitar unicidad; visual/Flutter condicionados; Android/restore/seguridad/UAT/release pendientes. Si HOLD sin cambio causal avanzar vertical independiente viable, no reiterar harness. 10V+10J sobre orden R8, no QA ni tercero. Sin código privado publicado, CI/merge/deploy. Este encabezado prevalece sobre R8 V1 y demás históricos. [Checkpoint anterior](https://github.com/sierraglobalcompany-rgb/Jornato/blob/c36dfbd64cfdbb0f96210630165d62bb9fc5f0b8/docs/JORNATO_CONTINUIDAD.md).
+
+---
+
 # JORNATO — CHECKPOINT POST H6-R7 / ORDEN H6-R8 · 06-DIC-2026 Colombia
 
 STATE=READY_QA_EXISTING_CONTRACT_ONLY
