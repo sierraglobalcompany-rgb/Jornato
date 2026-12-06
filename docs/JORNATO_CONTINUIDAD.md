@@ -1,3 +1,18 @@
+# JORNATO — CHECKPOINT POST R8 / B17 CONDICIONAL · 06-DIC-2026 Colombia
+
+LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+STATE=HOLD_OWNER_APPROVAL_B17
+OWNER_NEXT=PROPIETARIO_PARA_APROBACION_B17; THEN=CHATGPT_DIRECTOR
+R8_CLOSED_NO_REEXECUTION; NO_R9_ORDER
+AUTH_B14_A_B_C_D_E=APPROVED_EXPLICIT
+AUTH_B17=NOT_YET_VERIFIED_APPROVED; AUTH_MULTI_SITE_EXPANSION=NOT_APPROVED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED; H6_GLOBAL=NO_GO
+WORKTREE_LOCAL=NOT_VERIFIED; CURRENT_DOCKER_STATE=NOT_VERIFIED; RESTART_CODEX=NO
+
+[Adjudicación R8 y propuesta B17](https://github.com/sierraglobalcompany-rgb/Jornato/blob/0c24141bf5054f6634cc259ce788f46e983c0898/docs/CODEX_LOTE_ACTUAL.md) blob 3e9a414f4aa95bcb41a8d428ead6ad33f4a7810e. ZIP R8 13953 bytes SHA256 9dc81cf68a438730231efb9663aeb02c703eb36615f32cf34bdaa6b5400cf687 CRC32 ff037e66, 11 miembros, manifiesto 10/10 y delta/inventario 10/10, 29 rutas candidato; QA reportada 30/1197, 03A/B/03R/04 PASS_LOCK_WAIT_CAUSAL con IDs/hash SQL/tiempos concretos NOT_RETAINED, E06 dos conexiones 62809/62810 un evento/recibo/feed; no rerun para recuperar números. V13-02 GAP_CONTRACT, visual NOT_RUN, Flutter HOLD_TOOLCHAIN, Android HOLD_PLATFORM, restore/seguridad/UAT/release pendientes. R8 focal aceptado, no R9 automático. Preimagen 294 reportada PRE-R8, no respaldo post-R8/off-device. No código privado publicado. Siguiente vertical B17 permisos/citas/incapacidad declarada/vacaciones ledger, independiente del bloqueo Flutter; autorización específica pendiente, no reaprobar A–E. Markdown CONDICIONAL exacto CODEX_JORNATO_H7_B17_NOVEDADES_VACACIONES_CONTRATO_CONDICIONAL_20261206.md 23071 bytes SHA256 35f305226cc411ecc064c3fcc6188ffc9cb27b6ae4cb9008e353d55417a660f4. No ejecutar hasta aprobación expresa §1 y registro Director; checkpoint remoto condensado no copia idéntica. No ampliación multisede ni legal/adjuntos/nómina/release. Si autorización o retorno posterior aparece, adjudicar delta únicamente. Encabezado prevalece sobre estados históricos. [Checkpoint R8 archivado](https://github.com/sierraglobalcompany-rgb/Jornato/blob/fdd4c8370a6a6f66f76801fafd3b88d5d28ecd21/docs/JORNATO_CONTINUIDAD.md).
+
+---
+
 # JORNATO — CHECKPOINT H6-R8 V2 AUDITADO · 06-DIC-2026 Colombia
 
 STATE=READY_QA_EXISTING_CONTRACT_ONLY
