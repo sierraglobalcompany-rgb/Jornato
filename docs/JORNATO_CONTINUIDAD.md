@@ -1,3 +1,18 @@
+# JORNATO — CHECKPOINT ACTUAL H6-R7 V2 · 05-DIC-2026 Colombia
+
+STATE=READY_FOR_LOCAL_EXECUTION_WITH_GUARDS
+LAST_CLOSED=H6-R6 / SERVER_D_E_QA_PASS_G3_PARTIAL
+R7_V2_ISSUED_NOT_EXECUTED_BY_DIRECTOR
+OWNER_NEXT=CODEX_LUNA_IF_V1_NOT_STARTED; IF_V1_ACTIVE=DO_NOT_DUPLICATE; IF_V1_CLOSED=ADJUDICATE_EXISTING_RETURN
+RESTART_CODEX=NO; RELEASE_APPROVED=NO; WORKTREE_LOCAL=NOT_VERIFIED; CURRENT_DOCKER_STATE=NOT_VERIFIED
+AUTH_B14=APPROVED_EXPLICIT; AUTH_R4=APPROVED_EXPLICIT_A_B_C; AUTH_R6_D_E=APPROVED_EXPLICIT_D_E
+
+Orden vigente condensada y registro 10V+10J diferencial: [CODEX_LOTE_ACTUAL](https://github.com/sierraglobalcompany-rgb/Jornato/blob/126df5fb2065bfcec63d6e97cc6f0f1a722a7234/docs/CODEX_LOTE_ACTUAL.md), blob bf2f45730db3ce2c3e8fe4f71f706ba0413c6657. Orden exacta descargada por usuario CODEX_JORNATO_H6_R7_V2_CIERRE_VERTICAL_PRO_AUDITADO_20261205.md, 46988 bytes SHA256 f27f57fe00910d2044b6fc69925c3bae665574011f8a6967dd22aa39d36f7752. Remoto es checkpoint condensado, no copia byte a byte. V1 SHA 055c527557c36afa377662cd5f357d4cf4e04d2a31ca5ab3f5aff08d72d1008f queda supersedida sólo si no se inició. No duplicar trabajo ni reabrir auditorías, R6 o A–E. La orden no fue ejecutada por Director. Siguiente: custodia local y runtime → V13 → V10 → recorrido Pro Blade → Flutter si nueva causa → ZIP único/retorno concreto → Director. B17 no es fallback automático del mismo runtime. No ampliar permisos, no tocar main, WIP, CI ni deploy. H6 integral, RRHH/ATS, seguridad, restore, Android, UAT y release siguen pendientes; mantener plan integral en la orden y handoff históricos. No declarar respaldo externo o código publicado.
+
+El encabezado actual prevalece sobre cualquier texto READY/CLOSED/NO_R7_ORDER_ISSUED histórico inferior. Checkpoint anterior inmutable ee503b0599f14437a43ac0c805e460fc4c23e891. Si hay retorno posterior, adjudicar ese delta, no repetir V2. 20 pasadas previas V1 conservadas por hash; 20 pasadas V2 sólo sobre instrucciones nuevas y ambigüedades, no QA ni auditor externo.
+
+---
+
 # JORNATO — CHECKPOINT POST H6-R6 · 05-DIC-2026 Colombia
 
 STATE=SERVER_D_E_QA_PASS_G3_PARTIAL
