@@ -1,3 +1,20 @@
+# JORNATO — CHECKPOINT 09-DIC-2026 · DESARROLLO DIRECTO B17
+
+OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_DIRECTOR_DELTA=PURE_DOMAIN_PASS_HOST_SANDBOX
+B17_SERVER_VERTICAL=NOT_INTEGRATED; WORKTREE_LOCAL=NOT_VERIFIED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+El propietario solicita desarrollo directo sin Codex (09-dic-2026). Se implementaron y probaron dos valores de dominio PHP independientes, sin publicar fuente privada: VacationBalance (saldo entero conocido/desconocido, reserva, liberación, consumo, compensación, límites) y VacationSelection (selección exacta de días civiles, zona IANA, intervalos UTC ms, fin de periodo, DST y fechas inexistentes). PHP 8.4.24 CLI aislado: 3 lint PASS, 14 pruebas / 15752 comprobaciones PASS, sin Laravel, DB, HTTP ni Actions. No es otro ledger ni escritor; autoridad, transacción, idempotencia, integridad referencial y autorización pertenecen al servicio real. No hay evidencia de integración en el backend.
+
+Paquete privado entregado al propietario: JORNATO_B17_DIRECTOR_DESARROLLO_20261209_UNICO.zip, 10388 bytes, SHA256 01a4bf48bed61dc7e8d0e9ceab6cbe77b65ee2c9fb31080b58385e1316cf21d4, CRC32 9ac76ae2, 6 archivos, manifiesto 5/5 PASS. Incluye fuente nueva, runner de pruebas, salida QA y CHECKPOINT.md. Recuperar el ZIP de la conversación por nombre/hash; no reconstruir a ciegas ni volver a enviar prompts a Codex. Fuente VacationBalance.php SHA256 184f887b76b9521c4bb709ed7b4cd58d2a7d5beedb64a270040aad6325e8ec79; VacationSelection.php SHA256 bea826f943288fcf728c651169cb39e072de7078377e7cef0fbf200a606dbbac.
+
+El repositorio figura público y no se identificó una rama con Laravel post-R8. No publicar código privado, credenciales ni datos; no merge/deploy. Siguiente: disponer de fuente actual saneada por canal privado, verificar si ya existe implementación equivalente B17, incorporar sólo el delta útil en el escritor existente, conectar autorización/portal/API y ejecutar T01–05 con MariaDB aislada. Actions no fue necesario para este incremento; no afirmar CI ejecutada. No reabrir R8 ni pedir de nuevo B17/A–E. Conservar contrato exacto en docs/CODEX_LOTE_ACTUAL.md (blob c72ee0131d2a30de60dfff86a54e8a679e5617f4); no reenviar a Codex. Esta cabecera prevalece sobre OWNER_NEXT y estados de ejecución históricos. Sin ampliación multisede ni cálculo legal ni adjuntos clínicos. H6 integral, B17 integral, móvil, seguridad, restore, UAT y release pendientes.
+
+---
+
 # JORNATO — CHECKPOINT H7-B17 V2 AUTORIZADO · 06-DIC-2026 Colombia
 
 STATE=READY_B17_APPROVED_QA
