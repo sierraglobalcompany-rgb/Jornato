@@ -1,3 +1,19 @@
+# JORNATO — CHECKPOINT 09-DIC-2026 · HOLD_SOURCE_ACCESS
+
+OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_DIRECTOR_DELTA3=PURE_DOMAIN_PASS_HOST_SANDBOX
+SOURCE_EXPORT_TOOL=PASS_SYNTHETIC_LINUX; SOURCE_EXPORT_ACTUAL=NOT_RUN_PC
+B17_SERVER_VERTICAL=HOLD_SOURCE_ACCESS; WORKTREE_LOCAL=NOT_VERIFIED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+Petición de continuar sin Codex recibida 10-dic-2026 02:05 UTC (09-dic Colombia). No nuevo snapshot del servidor adjunto. Consulta directa server/composer.json en las cuatro ramas conocidas (main, feat/fase0-base-flutter-jornato, feat/jornato-f0-archive-shifts-no-ci-20261117 y rama documental) devolvió 404 en las cuatro. No inferir ausencia de código local. No repetir esta búsqueda salvo que llegue una referencia nueva. El código privado no se ha publicado. No nuevo desarrollo productivo ni QA en este corte: continuar creando módulos aislados o exportadores redundantes contraviene la arquitectura y el plan de integración. Actions no puede recuperar por sí mismo la fuente del PC y no se ejecutó.
+
+Entrega vigente (sin cambios): JORNATO_B17_DIRECTOR_INTEGRACION_EXPORTADOR_20261209_UNICO.zip, 38326 bytes SHA256 c285270e6db83b358da1c75bd8bb1daa1a3691625530dc720531877b70872d52, 18 miembros, CRC interno limpio comprobado nuevamente sólo para disponibilidad de entrega. Contiene seis clases PHP, pruebas de dominio y exportador local ya probado; no repetir pruebas históricas. Única dependencia para continuar: snapshot saneado ACTUAL del servidor por canal privado, generado con herramientas/EXPORTAR_JORNATO.cmd (Python existente 3.9+) o respaldo equivalente. Revisar contenido antes de adjuntar. No subir código a repo público ni cambiar visibilidad sin autorización. Al recibir fuente, Director implementa integración existente según contrato B17 exacto preservado, ejecuta QA T01–05 y usa Actions sólo si existe repo privado/fuente/workflow autorizado. Si B17 ya implementado, recuperar retorno y aplicar sólo delta. No crear R9, no reaprobar A–E/B17, no merge/deploy/release. No volver a fabricar ZIP de evidencia ni nuevos checkpoints si no cambia la fuente, autorización o resultado. Prevalece este encabezado sobre históricos.
+
+---
+
 # JORNATO — CHECKPOINT 09-DIC-2026 · DESBLOQUEO DE INTEGRACIÓN B17
 
 OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
