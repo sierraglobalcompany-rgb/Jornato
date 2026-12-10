@@ -1,3 +1,20 @@
+# JORNATO — CHECKPOINT 09-DIC-2026 · B17 DESARROLLO DIRECTO INCREMENTO 3
+
+OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_DIRECTOR_DELTA3=PURE_DOMAIN_PASS_HOST_SANDBOX
+B17_SERVER_VERTICAL=NOT_INTEGRATED; WORKTREE_LOCAL=NOT_VERIFIED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+Desarrollo real acumulativo sin Codex: dos clases PHP nuevas LeaveDecision (reglas de revisión y transición compartidas por vacaciones y novedades; sin autorización ni persistencia) y LeaveInterval (intervalos UTC-ms semiabiertos, zona IANA, fechas civiles de límites; cinco categorías de permiso/citas/incapacidad declarada). VacationLifecycle delega regla común, conserva sus guardas y efectos contables; 116→93 líneas. No duplicar flujo ni saldo, no imponer categorías como API. No aplicar/consumir saldo de vacaciones por permisos médicos u otras novedades. Controversia no cambia decisión. No modificación de C. PHP 8.4.24 sandbox: 5 lint PASS; 9 pruebas nuevas/169 comprobaciones PASS; regresión causal tras modificar VacationLifecycle 12 pruebas/932 comprobaciones PASS; ejecución actual 21/1101. No se repitió primer corte 14/15752 ni R8. 6 archivos previos no afectados idénticos. QA histórico separado del candidato nuevo. No certificar Laravel/MariaDB/HTTP/CI ni privacidad de rutas.
+
+ZIP privado acumulativo JORNATO_B17_DIRECTOR_INCREMENTO3_20261209_UNICO.zip 28846 bytes SHA256 29da07268cd6babb905b525c130c748ff9ccffff0a11fec155f68ac1022d0483 CRC32 ab1f3dea, 14 miembros, manifiesto 13/13 PASS, testzip limpio. Seis clases, tres runners, evidencias y checkpoint. LeaveDecision.php SHA256 7bdcbf268b4e205f00642471ef0f59cfbdcea5c7180a2f49556c1e342eab4044; LeaveInterval.php SHA256 6182180068e20157ca9d1cc4b38f56592f855fb832e9dd945fdfca8ba13336ec; VacationLifecycle.php SHA256 5cf266cfc6f09cd0f5eb9d666c1c849ab91c4bee21d56ca874efb79595c8bc22; CHECKPOINT.md SHA256 d3a88459b2e8262566205ec8ba4b2510b768322301d5858e2a472e7d5b61fbe8. Recuperar archivo exacto de conversación por nombre/hash, no reconstruir.
+
+Repositorio comprobado público, búsqueda de repositorios por nombre no encontró otro Jornato accesible. No publicar fuente privada ni cambiar visibilidad. Último incremento de dominio puro planificado: siguiente avance requiere código fuente real actual saneado del servidor (no preimagen PRE-R8), o repositorio privado autorizado. Reutilizar snapshot vigente si existe, excluir secretos/credenciales/datos/DB/vendor/cachés/binarios. No usar Codex. Cuando exista fuente, localizar equivalentes B17 y portar únicamente delta útil al servicio existente. Autoridad/grant/consentimiento/revisión y referencias resueltos por servidor bajo lock estable; persistir una sola transición/movimiento/justificación/auditoría/aviso en transacción; saldo aritmético no segunda autoridad persistida; intervalos no vacacionales sin ledger. Portal/API real y T01–05 en MariaDB aislada, sólo regresión afectada. Actions útil sólo con fuente real y workflow autorizado; no ejecutada en este corte. No continuar creando módulos aislados especulativos. Contrato original docs/CODEX_LOTE_ACTUAL.md blob c72ee0131d2a30de60dfff86a54e8a679e5617f4 preservado. No reabrir R8/A–E/B17 autorizaciones; sin multisede nueva, clínicos, nómina, merge/deploy/release. V13-02, H6 integral, B17 integral, Flutter, Android, restore, seguridad, UAT y legal siguen pendientes. Esta cabecera prevalece sobre histórico; Director sigue, Codex no reiniciar.
+
+---
+
 # JORNATO — CHECKPOINT 09-DIC-2026 · B17 DESARROLLO DIRECTO INCREMENTO 2
 
 OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
