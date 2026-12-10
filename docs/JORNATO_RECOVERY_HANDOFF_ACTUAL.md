@@ -1,3 +1,21 @@
+# JORNATO — CHECKPOINT 09-DIC-2026 · DESBLOQUEO DE INTEGRACIÓN B17
+
+OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2/R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_DIRECTOR_DELTA3=PURE_DOMAIN_PASS_HOST_SANDBOX
+SOURCE_EXPORT_TOOL=PASS_SYNTHETIC_LINUX; SOURCE_EXPORT_ACTUAL=NOT_RUN_PC
+B17_SERVER_VERTICAL=NOT_INTEGRATED; WORKTREE_LOCAL=NOT_VERIFIED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+Se conserva el incremento 3 íntegro (seis clases PHP y QA). Para resolver el bloqueo real de acceso a Laravel, Director implementó exportador local de sólo lectura de fuente permitida y lanzador Windows, sin Codex. Enumeración de 20 repositorios accesibles no identificó otro Jornato. El repositorio conocido figura público; no publicar nuevas fuentes ni cambiar visibilidad. Herramienta usa Python estándar >=3.9 si ya disponible, sin instalaciones, Git/Docker/red, no sobrescribe ni modifica DEV. Selecciona fuentes Laravel y QA, excluye .env, datos/DB, dependencias/cachés, privados y enlaces, bloquea patrones de credenciales, detecta cambios observables, valida SHA/CRC y cobertura. Escaneo NO garantiza ausencia de información sensible: revisar antes de adjuntar por canal privado; no ZIP cifrado ni backup integral. Si bloqueo por literal sospechoso, no imprimir secreto ni desactivar controles. 15/15 tests sintéticos PASS en Python 3.13.5 Linux, CLI real 12 archivos exportados/verificados exit 0; lanzador CMD y exportación del PC NOT_RUN. No nuevas clases especulativas, no integración ni pruebas Laravel/DB/Actions ejecutadas.
+
+Paquete privado acumulativo JORNATO_B17_DIRECTOR_INTEGRACION_EXPORTADOR_20261209_UNICO.zip, 38326 bytes, SHA256 c285270e6db83b358da1c75bd8bb1daa1a3691625530dc720531877b70872d52, CRC32 33dcc246, 18 miembros, manifiesto 17/17 PASS, 12 archivos anteriores intactos (excluye checkpoint y manifiesto actualizados). Incluye fuente y QA previos, herramientas/exportar_servidor.py SHA256 6d8202a834bd67916e2de448f9a9e61dee71d841e6e6d12a5ac9a6574b04677f, lanzador herramientas/EXPORTAR_JORNATO.cmd, tests y QA_EXPORTADOR.txt. CHECKPOINT.md SHA256 45ee7f109d32362ae20aef8a34db5b51aadacecb49a24b6c0c460c91d530a480. Recuperar paquete por nombre/hash desde conversación privada; no reconstruir ni publicar.
+
+Única acción de usuario: extraer ZIP fuera de DEV y abrir herramientas/EXPORTAR_JORNATO.cmd. Si Python >=3.9 existe, generará JORNATO_FUENTE_*.zip local (carpeta usuario) con fuentes actuales D:\codex\Jornato\server y documentos seleccionados. Revisar contenido y adjuntar por canal privado, sin credenciales/datos personales. Si no hay Python, no instalar por esta orden: usar respaldo saneado actual. Si bloqueo, devolver sólo mensaje/ruta. Director reanuda con fuente real: localizar B17 existente y reutilizar, adaptar sólo deltas útiles de seis clases, integrar escritor/lector/API/Blade y T01–05 MariaDB propia, regresión sólo afectada. Actions sólo con fuente correcta en repo privado autorizado y workflow aislado sin deploy. No repetir R8 ni autorizaciones A–E/B17. Contrato original docs/CODEX_LOTE_ACTUAL.md blob c72ee0131d2a30de60dfff86a54e8a679e5617f4 intacto. V13-02, H6 integral, B17 integral, Flutter, Android, restore, seguridad, UAT y legal pendientes. Sin merge/deploy/release, multisede nueva, clínicos ni nómina. Prevalece esta cabecera; no reiniciar Codex.
+
+---
+
 # JORNATO — CHECKPOINT 09-DIC-2026 · B17 DESARROLLO DIRECTO INCREMENTO 3
 
 OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
