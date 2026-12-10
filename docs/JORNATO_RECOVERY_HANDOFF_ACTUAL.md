@@ -1,3 +1,20 @@
+# JORNATO — CHECKPOINT 09-DIC-2026 · B17 DESARROLLO DIRECTO INCREMENTO 2
+
+OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2 / R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_DIRECTOR_DELTA2=PURE_DOMAIN_PASS_HOST_SANDBOX
+B17_SERVER_VERTICAL=NOT_INTEGRATED; WORKTREE_LOCAL=NOT_VERIFIED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+Incremento acumulativo real, sin Codex: dos nuevas clases PHP puras. VacationLifecycle integra aritmética y selección previas con transiciones de envío/reserva, aclaración/respuesta, aprobación, cancelación/rechazo, aplicación y reversión; valida revisión, estado, referencia/cantidad efectiva, fin de periodo y confirmación. No consume al aprobar, compensa sólo consumo previo, reserva ajena intacta. LeaveIntervalConflict clasifica solapes de intervalos semiabiertos UTC-ms de justificaciones/trabajo y distingue fuentes completas/parciales/desconocidas; conserva conflicto conocido incluso con cobertura parcial, sin alterar asistencia C ni calcular total combinado. No nuevo ledger ni escritor ni autorización; integrar en escritor y lector reales, no endpoints directos. PHP 8.4.24 aislado, 3 lint PASS y 12 pruebas nuevas/932 comprobaciones PASS, matriz 7x12, 6+2 separado, conflicto tardío, estados/revisión/referencias, intervalos exhaustivos. Primer lint de runner falló por colisión link() nativa, corregida a ledgerLink antes de ejecución final. Las 14 pruebas/15752 comprobaciones anteriores se conservan como histórico, no se reejecutaron. No afirmar idempotencia DB ni PASS Laravel/HTTP/CI.
+
+Paquete privado acumulativo JORNATO_B17_DIRECTOR_INCREMENTO2_20261209_UNICO.zip: 20502 bytes, SHA256 6a58ab6773d0bbe67f03a0de827f9c08749addb60cb336f0e75408a79868af5b, CRC32 180760de, 10 archivos, manifiesto 9/9 PASS, testzip limpio. Incluye cuatro clases, runners y resultados de ambos cortes, CHECKPOINT.md. Clases previas byte a byte; nuevas VacationLifecycle.php SHA256 fe92f799ddd2e3d608b70185c1c7e41dca58f65228a6a36b713ea70b9df9b6a8 y LeaveIntervalConflict.php SHA256 f3c39d5a9c93005f25c4083bf65032a07c8a92eeab9067b8334b46641740d0d4; CHECKPOINT.md SHA256 5baa161c097ef7883e5c0cff5218bed5c95ebf7332053fc1feddde1194d411c9. Recuperar archivo exacto de conversación por nombre/hash, no reconstruir ni repetir.
+
+Repo verificado public y mismas cuatro ramas; Laravel post-R8 no identificado. No publicar fuente privada ni cambiar visibilidad; sólo checkpoint documental. Siguiente avance material requiere fuente actual saneada por canal privado o acceso al repo privado que la contiene. Reusar implementación B17 equivalente si existe, adaptar sólo delta útil al escritor/lector real, no inventar esquema. Usar snapshot bajo autoridad, lock y transacción existente, referencias resueltas y estado/revisión/finalización/confirmación del servidor, no inputs de autoridad del cliente. Saldo resultado es oráculo, no segundo saldo persistido; idempotencia/constraints, auditoría, justificación, avisos y referencias únicos pertenecen al escritor real. Aclaración abierta debe responder antes de aprobar en este delta, conservar modelo equivalente real si válido. Controversia no cambia decisión. Solapes en lectura/escritura con cobertura real, sin tocar C. Después portal/API y T01–05 MariaDB aislada; Actions sólo si fuente y workflow autorizados, no necesario para este corte. No reabrir R8/A–E/B17 autorizaciones, no volver a construir reglas entregadas. Contrato exacto preservado en docs/CODEX_LOTE_ACTUAL.md blob c72ee0131d2a30de60dfff86a54e8a679e5617f4. Sin merge/deploy/release, sin multisede nueva, nómina ni clínicos. R8 límites y demás gates conservados. Cabecera prevalece sobre histórico; Director sigue, Codex no reiniciar.
+
+---
+
 # JORNATO — CHECKPOINT 09-DIC-2026 · DESARROLLO DIRECTO B17
 
 OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
