@@ -1,3 +1,20 @@
+# JORNATO — CHECKPOINT 12-DIC-2026 · B17 PARCIAL / RESIDUAL FUNCIONAL
+
+STATE=READY_RESIDUAL_B17_QA
+LAST_CLOSED=JOR-H7-B17-REANUDACION-20261212 / B17_PARTIAL_PRODUCT_DELTA
+OWNER_NEXT=CODEX_LUNA; NEXT_OWNER_AFTER_RETURN=CHATGPT_DIRECTOR
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+CODEX=AVAILABLE; RESTART_CODEX=NO
+G0_ORIGINAL_PREEDIT=GAP_HISTORICAL_NOT_RECOVERABLE
+G0_RESIDUAL_CUSTODY=PENDING_VERIFICATION_BEFORE_EDIT
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+Retorno 12-dic 21:17:12 UTC. Director abrió ZIP real JOR-H7-B17-REANUDACION-20261212-UNICO.zip, 14596 bytes SHA256 5de9f25f11a9a571bdfc4dde5f125f5d129620fe0fb845b54fc3cfe5c51bcc61 CRC32 1b97f219, 11 miembros únicos, testzip limpio, manifiesto 10/10 bytes/SHA/CRC, 30/30 candidato/delta coinciden y dos filas documentales adicionales. QA reportada, no reejecutada: 25/545 PHPUnit exit0, 26 lint, 30/30 bind hashes, portal real CSRF 419/419 sin efecto, 302/302 titular y decisor distintos, APPROVED, saldo10, aviso único, incapacidad documental pendiente, canario ausente, controversia no reabre; helper detenido. Cinco clases Director adaptadas, LeaveInterval ORACLE_ONLY. G1/G2/T03/T05 PASS_FOCAL; G0/T01/T02/T04 PARTIAL, G4 PARTIAL. Carrera T04 7/6 B10 R7 una reserva 201/409, conexiones 2586/2589/2569, SQL hash cb8947a7be4aecb959f0086949fcdc779f99cf02d5d99881703f45eae8a2cb4c, PROCESSLIST Statistics, PASS_LOCK_WAIT_CAUSAL, no InnoDB wait textual. No repetir. Fuente WIP server no rastreada; comparación delta desde mid-work, no pre-edición. Checkpoint actual local JORNATO-H7-B17-FINAL-CANDIDATE-SOURCE-20261212.zip SHA256 426f037c3589bd2adbceba04ca2fddc35423879a9d8c44d10dfe1b1e58e641f9 restore 343/343 reportado, posterior, no preimagen ni off-device. No código publicado. G0 histórico no reparable retroactivamente; reutilizar candidato vigente verificado antes de nuevas ediciones.
+
+ÚNICA ORDEN residual [docs/CODEX_B17_CIERRE_RESIDUAL_20261212.md](https://github.com/sierraglobalcompany-rgb/Jornato/blob/0c5e352d94f89bd09bff945e79121e2b8e1e2e36/docs/CODEX_B17_CIERRE_RESIDUAL_20261212.md), blob c31d29060bc6afc1284abb9c3b1b254daedca126, archivo exacto CODEX_JORNATO_B17_CIERRE_RESIDUAL_20261212.md 15871 bytes SHA256 5cbdbd92ec7e4ed2115b49f1698163ff6846e719d1c50b70211220649c9ca4ea. Contrato §1/§1A V2 intacto c72ee0131d2a30de60dfff86a54e8a679e5617f4. No repetir R8, QA 25/545 ni 7/6 salvo dependencia, ni reaprobar B17. Completar celdas faltantes de autoridad, invariancia C rechazo/cancelación/reversión, rollback post-write mediante listener QueryExecuted test-only como R7 (sin seam productivo), verificar si existe evidencia exacta de concurrencia solape con saldo suficiente y lectura coherente B/R durante commit; si no, probarlas. Revisar sólo otros oráculos previos no acreditados, no reabrir T03/T05 por rutina. G0 residual custodia y Docker mismo stack aislado. Resultado objetivo B17_FUNCTIONAL_RESIDUAL_PASS_WITH_HISTORICAL_CUSTODY_GAP si todos los oráculos obligatorios y no P0/P1; no declarar G0 histórico PASS. Un ZIP JOR-H7-B17-RESIDUAL-20261212-UNICO.zip si delta, o HOLD concreto. Sin B18/B19/B20 automático, ni merge/deploy/CI público. Visual NOT_RUN, V13-02 GAP_CONTRACT, Flutter/Android/restore/seguridad/UAT/legal/release pendientes. No se ejecutó QA por Director. Prevalece este encabezado sobre órdenes anteriores de reanudación/HOLD; no duplicar tarea activa. Después retorno Director adjudica y decide siguiente frente.
+
+---
+
 # JORNATO — CHECKPOINT 12-DIC-2026 · B17 G0 HOLD_DOCKER_PIPE
 
 STATE=B17_G0_HOLD_DOCKER_PIPE
