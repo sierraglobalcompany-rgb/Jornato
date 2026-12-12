@@ -1,3 +1,17 @@
+# JORNATO — CHECKPOINT 12-DIC-2026 · B17 G0 HOLD_DOCKER_PIPE
+
+STATE=B17_G0_HOLD_DOCKER_PIPE
+OWNER_NEXT=PROPIETARIO_INICIAR_DOCKER_DESKTOP; THEN=CODEX_LUNA_RESUME_G0
+CODEX=AVAILABLE; RESTART_CODEX=NO
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2/R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_LOCAL_SOURCE_ACCESS=REPORTED_OK; B17_SERVER_VERTICAL=NOT_VERIFIED_COMPLETE
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+Retorno Codex comunicado 12-dic-2026 18:09:49 UTC: integración detenida en G0 antes de editar código; desktop-linux no responde por ausencia de pipe; revisó controlador, modelo, grants y rutas B17 existentes; preimagen R8 294/294 coincide con su manifiesto; no cambios ni pruebas. Evidencia textual reportada, no ZIP nuevo ni acceso independiente al PC. Verificación de manifiesto histórico no acredita por sí sola respaldo vigente post-R8: verificar/reutilizar snapshot actual conforme 0R antes de editar, sin duplicar respaldo válido. No reabrir R8, repetir inspección ya realizada ni fabricar ZIP por HOLD. Única acción inmediata del propietario: abrir Docker Desktop, dejar iniciar motor Linux y comunicar a Luna en misma conversación. Si continúa inaccesible, diagnóstico focal sólo del motor/pipe, no reset global ni tocar otros proyectos. Luna verifica identidad desktop-linux, stack/DB QA propios y custodia actual; si G0 pasa, continúa G1–G4 de misma orden sin nueva aprobación ni parada intermedia. No PHP/Composer host, DB alternativa, pull/rebuild global, merge/deploy ni Actions como sustituto de fuente local. Orden de reanudación íntegra conservada en docs/CODEX_REANUDACION_B17_20261212.md blob 6bf8c46057849f0939603a282268fcef9377c1bb; contrato V2 c72ee0131d2a30de60dfff86a54e8a679e5617f4 intacto. No nuevo código/QA en este retorno. Tras ZIP único de integración, Director adjudica. Este encabezado prevalece sobre READY_RESUME_LOCAL_B17 histórico.
+
+---
+
 # JORNATO — CHECKPOINT 12-DIC-2026 · REANUDACIÓN CODEX B17
 
 STATE=READY_RESUME_LOCAL_B17
