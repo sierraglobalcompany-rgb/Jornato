@@ -1,3 +1,22 @@
+# JORNATO — CHECKPOINT 12-DIC-2026 · REANUDACIÓN CODEX B17
+
+STATE=READY_RESUME_LOCAL_B17
+OWNER_NEXT=CODEX_LUNA; NEXT_OWNER_AFTER_RETURN=CHATGPT_DIRECTOR
+CODEX=AVAILABLE_REPORTED_BY_OWNER; RESTART_CODEX=NO
+AUTH_B17=APPROVED_CONDITIONAL_SATISFIED_BY_DIRECTOR
+LAST_CLOSED=H6-R8-V2/R8_INTEGRITY_CURRENT_CONTRACT_PASS_FOCAL
+B17_DIRECTOR_DELTA3=PURE_DOMAIN_PASS_HOST_SANDBOX
+B17_SERVER_VERTICAL=NOT_INTEGRATED_BY_DIRECTOR; WORKTREE_LOCAL=NOT_VERIFIED
+RELEASE_APPROVED=NO; B22=NOT_AUTHORIZED
+
+El propietario comunica 12-dic-2026 que Codex vuelve a estar disponible. Se reanuda el MISMO lote B17, no otro lote ni nueva auditoría. La condición HOLD_SOURCE_ACCESS del Director se resuelve únicamente cuando Luna compruebe acceso local real en D:\codex\Jornato; no se ha verificado el estado Windows ni un posible resultado posterior. Si B17 activo no interrumpir/duplicar; si cerrado recuperar ZIP existente; si parcial continuar sólo pendientes; si no iniciado ejecutar G0–G4. Contrato V2 exacto preservado sin cambio en docs/CODEX_LOTE_ACTUAL.md blob c72ee0131d2a30de60dfff86a54e8a679e5617f4. No reaprobar B17/A–E ni repetir 20 pasadas/R8.
+
+Orden única actual: [docs/CODEX_REANUDACION_B17_20261212.md](https://github.com/sierraglobalcompany-rgb/Jornato/blob/a74bb094c0dacc103068e0515d341b02a43ab2b9/docs/CODEX_REANUDACION_B17_20261212.md), blob 6bf8c46057849f0939603a282268fcef9377c1bb; idéntica a CODEX_JORNATO_B17_REANUDACION_INTEGRACION_20261212.md, 50069 bytes, 181 líneas, SHA256 bee575721a3d77094f0ba42e710c0ccb1fc95d983858eb473ec48765133b7e89. Preámbulo operativo nuevo seguido de V2 original byte a byte; una orden, no dos lotes. Recuperar aquí si cambia el chat.
+
+Paquete de código privado opcional JORNATO_B17_DIRECTOR_INTEGRACION_EXPORTADOR_20261209_UNICO.zip, 38326 bytes, SHA256 c285270e6db83b358da1c75bd8bb1daa1a3691625530dc720531877b70872d52, 18 miembros, manifiesto 17/17 comprobado por Director el 12-dic. Seis clases puras y pruebas anteriores, no integración. Luna compara equivalentes locales y reutiliza sólo lógica/oráculos necesarios, sin segundo ledger ni escritor ni auth; si ZIP no accesible no bloquear (DIRECTOR_DELTA=NOT_AVAILABLE). No ejecutar exportador ya que Luna accede localmente. Custodia POST-R8 actual, stack MariaDB aislado existente, G1–G3 T01–05 y regresión sólo causal, portal/API real, no repetir QA histórica. Un ZIP nuevo JOR-H7-B17-REANUDACION-20261212-UNICO.zip sólo si delta/evidencia; si retorno cerrado usar ZIP existente, si HOLD sin delta texto. Actualizar NEXT-CODEX/QA-ESTADO locales. Sin publicación de fuente privada, CI sobre repositorio público/obsoleto, merge/deploy/release ni nuevas autoridades; conservar todos los gates anteriores. No se ejecutó código ni Actions en este turno. Esta cabecera prevalece sobre HOLD_SOURCE_ACCESS y CODEX=NO_TOKENS históricos.
+
+---
+
 # JORNATO — CHECKPOINT 09-DIC-2026 · HOLD_SOURCE_ACCESS
 
 OWNER_NEXT=CHATGPT_DIRECTOR; CODEX=NO_TOKENS_NO_RESTART
